@@ -1,0 +1,13 @@
+numpy>=1.26
+scipy>=1.13
+scikit-learn>=1.4
+pandas>=2.0
+matplotlib>=3.8
+joblib>=1.3
+pillow>=10.0
+imageio>=2.30
+# only for pod_reconstruction/04_trajectory_models
+torch>=2.2
+# only for pod_reconstruction/01_data_extraction (reading LS-DYNA results)
+# ansys-dpf-core
+# lasso-python

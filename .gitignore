@@ -1,0 +1,15 @@
+# data and outputs are not part of the repository (industrial FE data)
+data/
+outputs/
+results/
+figures/
+*.npz
+*.npy
+*.d3plot*
+*.pt
+*.pth
+*.xlsx
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
